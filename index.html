@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing - Jeh Porcino Designer</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+        .banner {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        form {
+            width: 100%;
+            max-width: 500px;
+            background: #0d0d0d;
+            padding: 30px;
+            border: 2px solid #88177e;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(136, 23, 126, 0.2);
+        }
+        h2 { color: #88177e; margin-top: 0; text-align: center;}
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: #000;
+            border: 1px solid #333;
+            color: #fff;
+            box-sizing: border-box;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        input:focus, textarea:focus { border-color: #88177e; outline: none; }
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #88177e;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            border-radius: 4px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        button:hover { background-color: #a01c96; }
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <!-- Logo com o link direto do ImgBB -->
+        <img src="https://i.ibb.co/vCX9YV2r/logo-oficial.webp" alt="Jeh Porcino Designer" class="logo-img">
+    </div>
+
+    <form action="https://api.sheetmonkey.io/form/wSVJgDNbkrgeoJh9QJZcBX" method="POST">
+        <h2>Briefing do Projeto</h2>
+        <input type="text" name="nome" placeholder="Seu nome completo" required>
+        <input type="text" name="empresa" placeholder="Nome da empresa">
+        <input type="text" name="whatsapp" placeholder="Seu WhatsApp" required>
+        <input type="text" name="link_social" placeholder="Link do seu Instagram ou site atual">
+        <textarea name="objetivo" placeholder="Qual o objetivo principal do seu site?" rows="3"></textarea>
+        <textarea name="publico" placeholder="Quem é o seu público-alvo?" rows="2"></textarea>
+        <textarea name="problema" placeholder="Qual o principal problema que o site deve resolver?" rows="2"></textarea>
+        <textarea name="sites_admira" placeholder="Cite 2 ou 3 sites que você admira" rows="2"></textarea>
+        <textarea name="pontos_fortes" placeholder="O que você mais gosta nesses sites?" rows="2"></textarea>
+        <textarea name="restricoes" placeholder="Existe algo que você NÃO quer no projeto?" rows="2"></textarea>
+        <textarea name="personalidade" placeholder="Como você define a personalidade da marca?" rows="2"></textarea>
+        <textarea name="paginas" placeholder="Quais páginas são indispensáveis?" rows="2"></textarea>
+        <textarea name="status_conteudo" placeholder="Você já possui fotos e textos prontos?" rows="2"></textarea>
+        <textarea name="observacoes" placeholder="Alguma observação adicional?" rows="3"></textarea>
+        
+        <button type="submit">Enviar Briefing</button>
+    </form>
+
+</body>
+</html>
